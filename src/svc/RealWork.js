@@ -53,4 +53,13 @@ export const realWork = [
     url: "https://ari-builds.github.io/shay-crawford/",
     color: "#c5a059",
   },
+  {
+    slug: "grand-ascension",
+    name: "Grand Ascension",
+    category: "Websites",
+    industry: "Credit repair and consulting",
+    location: "Massachusetts",
+    url: "https://ari-builds.github.io/grand-ascension/",
+    color: "#b8892e",
+  },
 ]
