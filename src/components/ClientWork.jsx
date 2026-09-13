@@ -8,6 +8,14 @@ import { CameraPass } from "./motion/CameraPass"
 
 const baseUrl = import.meta.env.BASE_URL || "/"
 
+const featureGrandAscension = (work) => {
+  if (!work.some((w) => w.slug === "grand-ascension")) return work.slice(0, 4)
+  return [
+    work.find((w) => w.slug === "grand-ascension"),
+    ...work.filter((w) => w.slug !== "grand-ascension").slice(0, 3),
+  ]
+}
+
 export default function ClientWork() {
   return (
     <section id="work" className="relative py-24 md:py-32">
@@ -29,7 +37,7 @@ export default function ClientWork() {
         </div>
 
         <div className="mt-12 grid lg:grid-cols-2 gap-6">
-          {realWork.slice(0, 4).map((work, i) => (
+          {featureGrandAscension(realWork).map((work, i) => (
             <Reveal key={work.slug} delay={i * 0.06}>
               <CameraPass>
                 <LivePreview
