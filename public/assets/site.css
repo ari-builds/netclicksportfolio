@@ -112,12 +112,12 @@ footer .wrap a{padding:8px 0;min-height:44px;display:inline-flex;align-items:cen
   .nums span{font-size:1rem!important}
   .fc{font-size:1rem!important}
   .cap{font-size:1rem!important}
-  p,li,.lane p,.lane li,.sv p,.sv li,.two p,.two li,.ask p,.ask li,.who p,.who li,.founder p,.founder li,.apply p,.apply li,.rv p,.rv li,.ob-top,.pl-price,.cw,.cw-pan,.cw-log,.cw-top,.fl-card,.nl{font-size:1rem!important}
-  .cw-note{font-size:.85rem!important}
+  p,li,.lane p,.lane li,.sv p,.sv li,.two p,.two li,.ask p,.ask li,.who p,.who li,.founder p,.founder li,.apply p,.apply li,.rv p,.rv li,.ob-top,.pl-price,.cw,.cw-pan,.cw-log,.cw-top,.fl-card,.nl,.crumb,.pref-source,.t{font-size:1rem!important}
+  .cw-note{font-size:1rem!important}
   summary{height:44px!important;min-height:44px!important}
   .faq-section button{min-height:44px!important}
 }
 summary{display:flex;align-items:center;justify-content:space-between;min-height:44px!important;height:44px!important;padding:0 16px!important}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
-.db button,.tg button,.wd .ctl2 button{min-height:44px}
+.db button,.tg button,.wd .ctl2 button,.cw-x{min-height:44px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
