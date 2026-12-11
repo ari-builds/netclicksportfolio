@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://netclicksbyari.tech/dashboard-builder.html">
+<title>Build your dashboard | NetClicks by Ari</title><meta name="description" content="Pick the widgets you want, drag to reorder, and watch a sample client dashboard assemble.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/extra.css"><link rel="stylesheet" href="assets/magic.css"><link rel="stylesheet" href="assets/ui.css"><script async src="https://news.google.com/swg/js/v1/publisher.js"></script></head><body data-site="netclicks">
+
+<header><div class="wrap"><nav><a class="logo" href="/">NetClicks <i>by Ari</i></a><div class="nl"><a href="platforms.html">Platforms</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="partners.html">Partners</a><a href="giving-back.html">Giving back</a><a href="how-it-works.html">How it works</a><a href="who-we-help.html">Who we help</a><a href="about.html">About</a><a href="dashboard-builder.html" class=on>Dashboard</a></div>
+<a class="btn btn-ink" href="apply.html" style="padding:.6em 1.15em;font-size:.9rem">Apply</a></nav></div></header>
+
+<section class="phero"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Dashboard</div><div class="eyebrow">Build your own</div><h1>Pick it. Drag it. <em>Watch it build.</em></h1><p>This is a sample of the dashboard every client gets. Choose what matters to your business and we'll wire it to your real numbers. Sample data only.</p></div></section>
+<section style="padding-top:10px"><div class="wrap db">
+<div class="pal"><div><h6>Start from</h6><div class="pre"><button data-p="builder">Builder</button><button data-p="home">Home services</button><button data-p="credit">Credit</button></div></div>
+<div><h6>Business name</h6><input type="text" id="bn" value="Your Business" maxlength="28"></div><div><h6>Accent</h6><div class="sw3" id="sw"><i class="on" data-c="#5b4bdb" style="background:#5b4bdb"></i><i data-c="#b5652b" style="background:#b5652b"></i><i data-c="#1f8a5b" style="background:#1f8a5b"></i><i data-c="#d64a6b" style="background:#d64a6b"></i><i data-c="#17150f" style="background:#17150f"></i></div></div>
+<div><h6>Widgets</h6><div class="tg" id="tg"></div></div>
+<a class="btn btn-ink" id="sd" href="mailto:netclicksbyari@gmail.com">Send me this dashboard</a></div>
+<div class="dash" id="dash"><div class="dh"><b id="dn">Your Business</b><span>Live · sample data</span></div><div class="dg" id="dg"></div></div>
+</div></section><section style="padding-top:0"><div class="wrap"><div class="ask rv" style="grid-template-columns:1fr auto;align-items:center">
+<div><div class="eyebrow" style="color:#a9a090">Ready?</div><h2 style="margin-top:10px">Two questions. <em>Then we talk.</em></h2></div>
+<a class="btn shine" style="background:var(--paper);color:var(--ink)" href="apply.html">Apply now</a></div></div></section>
+<footer><div class="wrap">NetClicks by Ari · <a href="mailto:netclicksbyari@gmail.com">netclicksbyari@gmail.com</a> · Simple. Honest. Effective.<br>
+<span style="display:inline-flex;gap:16px;flex-wrap:wrap;margin-top:10px"><a href="/">Home</a><a href="platforms.html">Platforms</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="partners.html">Partners</a><a href="giving-back.html">Giving back</a><a href="how-it-works.html">How it works</a><a href="who-we-help.html">Who we help</a><a href="about.html">About</a><a href="dashboard-builder.html">Dashboard</a><a href="faq.html">FAQ</a><a href="apply.html">Apply</a></span><div class="pref-source" style="margin-top:14px;min-height:40px"><div google-add-preferred-source-btn data-theme="dark"></div><a class="pref-fallback" href="https://www.google.com/preferences/source?q=netclicksbyari.tech" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:14px;color:inherit;text-decoration:underline;text-underline-offset:4px">Add us as a preferred source on Google</a></div></div></footer>
+<script src="assets/magic.js"></script><script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// drag sliders
+document.querySelectorAll('.ba').forEach(b=>{const top=b.querySelector('.top'),h=b.querySelector('.h');let auto=true,t0=performance.now();
+const set=p=>{p=Math.max(2,Math.min(98,p));top.style.clipPath=`inset(0 ${100-p}% 0 0)`;h.style.left=p+'%'};
+const mv=e=>{auto=false;const r=b.getBoundingClientRect();const x=(e.touches?e.touches[0].clientX:e.clientX)-r.left;set(x/r.width*100)};
+b.addEventListener('pointermove',e=>{if(e.buttons||e.pointerType==='mouse')mv(e)});b.addEventListener('touchmove',mv,{passive:true});
+const loop=t=>{if(auto)set(50+38*Math.sin((t-t0)/1400));requestAnimationFrame(loop)};requestAnimationFrame(loop)});
+// word swap
+document.querySelectorAll('.swap').forEach(s=>{const w=[...s.children];let i=0;setInterval(()=>{w[i].classList.remove('on');i=(i+1)%w.length;w[i].classList.add('on')},2000)});
+// sticky steps
+const sts=[...document.querySelectorAll('.ss .st')],scrx=[...document.querySelectorAll('.screenx>div')];
+if(sts.length){addEventListener('scroll',()=>{let k=0;sts.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.55)k=i});sts.forEach((s,i)=>s.classList.toggle('on',i===k));scrx.forEach((s,i)=>s.classList.toggle('on',i===k))},{passive:true});sts[0].classList.add('on');scrx[0]&&scrx[0].classList.add('on')}
+// lead flow dots
+const lf=document.querySelector('.lf svg');if(lf){const ps=[...lf.querySelectorAll('.pth')],g=lf.querySelector('#dots');const cls=['','b','c'];
+ps.forEach((p,k)=>{for(let j=0;j<4;j++){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('r',5);c.setAttribute('class','dot '+cls[k]);c.dataset.k=k;c.dataset.o=j/4+k*.1;g.appendChild(c)}});
+const cnt=lf.querySelector('#booked');let n=0,last=0;
+const tk=t=>{[...g.children].forEach(c=>{const p=ps[c.dataset.k],L=p.getTotalLength(),u=((t/3200)+ +c.dataset.o)%1,pt=p.getPointAtLength(u*L);c.setAttribute('cx',pt.x);c.setAttribute('cy',pt.y)});if(t-last>800){last=t;n++;cnt.textContent=n+' booked'}requestAnimationFrame(tk)};requestAnimationFrame(tk)}
+
+const W={
+ leads:{t:'Leads this week',r:()=>`<div class="big" data-n="34">0</div><div class="sm">+18% vs last week</div><svg class="sp" viewBox="0 0 200 50" style="width:100%;margin-top:8px"><path pathLength="1" d="M0 40 L25 34 L50 38 L75 26 L100 30 L125 18 L150 22 L175 10 L200 6"/></svg>`},
+ textback:{t:'Missed calls texted back',r:()=>`<div class="ring"><svg viewBox="0 0 84 84"><circle class="bg" cx="42" cy="42" r="36"/><circle class="fg" cx="42" cy="42" r="36" data-ring="1"/></svg><div><div class="big" style="font-size:2.4rem">12 / 12</div><div class="sm">answered in under 30 sec</div></div></div>`},
+ booked:{t:'Booked this week',r:()=>`<div class="wk">${['M','T','W','T','F','S','S'].map((d,i)=>`<div class="${[0,1,3,4].includes(i)?'y':''}">${[0,1,3,4].includes(i)?['2','1','3','2'][[0,1,3,4].indexOf(i)]:d}</div>`).join('')}</div><div class="sm" style="margin-top:10px">8 jobs on the calendar</div>`},
+ revenue:{t:'Revenue by week',wide:1,r:()=>`<div class="bars2">${[30,38,34,48,52,60,58,76].map(h=>`<i data-h="${h}"></i>`).join('')}</div><div class="sm" style="margin-top:8px">8 weeks · trending up</div>`},
+ ads:{t:'Ad spend vs jobs',r:()=>`<svg class="sp" viewBox="0 0 220 80" style="width:100%"><path pathLength="1" d="M0 60 L40 54 L80 56 L120 40 L160 36 L220 22"/><path pathLength="1" d="M0 70 L40 66 L80 62 L120 58 L160 50 L220 46" style="stroke:#bbb;animation-delay:.3s"/></svg><div class="sm">Colour: jobs won. Grey: spend, paid only on results.</div>`},
+ permits:{t:'Permit feed',wide:1,r:()=>['Glendale · Residential · $460K','Livingston · 6-unit · $1.11M','Ogden · Residential · $283K'].map(x=>`<div class="hb" style="grid-template-columns:1fr"><span>${x}</span></div>`).join('')+'<div class="sm">Addresses blurred until you sign</div>'},
+ reviews:{t:'Reviews',r:()=>`<div class="big" style="color:#f2b01e">★★★★★</div><div class="sm">18 requests sent · 7 new 5-star</div>`},
+ pipe:{t:'Pipeline',r:()=>[['New',90],['Contacted',70],['Quoted',45],['Won',22]].map(([a,v])=>`<div class="hb"><span>${a}</span><div><i data-w="${v}"></i></div><b>${v}</b></div>`).join('')},
+};
+const P={builder:['permits','leads','pipe','booked','revenue'],home:['leads','textback','reviews','booked','ads','revenue'],credit:['leads','textback','pipe','reviews']};
+let on=['leads','textback','booked','revenue'],dg=document.getElementById('dg'),tg=document.getElementById('tg');
+Object.entries(W).forEach(([k,v])=>{const b=document.createElement('button');b.textContent=v.t;b.dataset.k=k;b.onclick=()=>{on.includes(k)?on=on.filter(x=>x!==k):on.push(k);render()};tg.appendChild(b)});
+function anim(){dg.querySelectorAll('[data-n]').forEach(e=>{const end=+e.dataset.n;let t0=null;const f=ts=>{t0??=ts;const p=Math.min(1,(ts-t0)/1100);e.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+ setTimeout(()=>{dg.querySelectorAll('[data-h]').forEach(e=>e.style.height=e.dataset.h+'%');dg.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w+'%');dg.querySelectorAll('[data-ring]').forEach(e=>e.style.strokeDashoffset=0)},60)}
+let dragK=null;
+function render(){tg.querySelectorAll('button').forEach(b=>b.classList.toggle('on',on.includes(b.dataset.k)));
+ dg.innerHTML=on.length?on.map(k=>`<div class="wd ${W[k].wide?'wide':''}" draggable="true" data-k="${k}"><div class="ctl2"><button data-m="-1" title="Move up">↑</button><button data-m="1" title="Move down">↓</button><button data-m="x" title="Remove">×</button></div><h5>${W[k].t}</h5>${W[k].r()}</div>`).join(''):'<div class="empty" style="grid-column:1/-1">Pick a widget on the left.</div>';
+ anim();sd.href='mailto:netclicksbyari@gmail.com?subject='+encodeURIComponent('My dashboard: '+bn.value)+'&body='+encodeURIComponent('Business: '+bn.value+'\n\nWidgets, in order:\n'+on.map(k=>'- '+W[k].t).join('\n')+'\n\nWhat I do:\n')}
+dg.addEventListener('click',e=>{const b=e.target.closest('.ctl2 button');if(!b)return;const k=b.closest('.wd').dataset.k,i=on.indexOf(k);if(b.dataset.m==='x')on.splice(i,1);else{const j=i+ +b.dataset.m;if(j>=0&&j<on.length){[on[i],on[j]]=[on[j],on[i]]}}render()});
+dg.addEventListener('dragstart',e=>{const w=e.target.closest('.wd');if(!w)return;dragK=w.dataset.k;w.classList.add('drag')});
+dg.addEventListener('dragend',e=>{e.target.classList&&e.target.classList.remove('drag');render()});
+dg.addEventListener('dragover',e=>{e.preventDefault();const w=e.target.closest('.wd');if(!w||!dragK||w.dataset.k===dragK)return;const a=on.indexOf(dragK),b=on.indexOf(w.dataset.k);on.splice(a,1);on.splice(b,0,dragK);const nodes=[...dg.children],m=nodes.find(n=>n.dataset.k===dragK);dg.insertBefore(m,a<b?w.nextSibling:w)});
+document.querySelectorAll('.pre button').forEach(b=>b.onclick=()=>{on=[...P[b.dataset.p]];render()});
+bn.oninput=()=>{dn.textContent=bn.value||'Your Business';render()};
+document.querySelectorAll('#sw i').forEach(i=>i.onclick=()=>{document.querySelectorAll('#sw i').forEach(x=>x.classList.remove('on'));i.classList.add('on');document.getElementById('dash').style.setProperty('--a',i.dataset.c)});
+render();</script><script src="assets/ui.js" defer></script><script src="assets/pref.js" data-domain="netclicksbyari.tech" defer></script></body></html>
