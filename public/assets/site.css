@@ -114,6 +114,7 @@ footer .wrap a{padding:8px 0;min-height:44px;display:inline-flex;align-items:cen
   .cap{font-size:1rem!important}
   p,li,.lane p,.lane li,.sv p,.sv li,.two p,.two li,.ask p,.ask li,.who p,.who li,.founder p,.founder li,.apply p,.apply li,.rv p,.rv li,.ob-top,.pl-price,.cw,.cw-pan,.cw-log,.cw-top,.fl-card,.nl{font-size:1rem!important}
   .cw-note{font-size:.85rem!important}
+  summary{height:44px!important;min-height:44px!important}
 }
 summary{display:flex;align-items:center;justify-content:space-between;min-height:44px!important;height:auto!important;padding:0 16px!important}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
