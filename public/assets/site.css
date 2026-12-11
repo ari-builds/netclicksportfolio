@@ -112,7 +112,7 @@ footer .wrap a{padding:8px 0;min-height:44px;display:inline-flex;align-items:cen
   .nums span{font-size:1rem}
   .fc{font-size:1rem}
   .cap{font-size:1rem}
-  p,li{font-size:1rem}
+  p,li,.lane p,.lane li,.sv p,.sv li,.two p,.two li,.ask p,.ask li,.who p,.who li,.founder p,.founder li,.apply p,.apply li,.rv p,.rv li{font-size:1rem!important}
 }
 summary{min-height:44px}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
