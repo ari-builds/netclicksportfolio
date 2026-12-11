@@ -7,7 +7,7 @@ img{max-width:100%;display:block}a{color:inherit}
 h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
 h1{font-size:clamp(3rem,7.4vw,6rem)}h2{font-size:clamp(2.3rem,4.8vw,3.8rem)}h3{font-size:1.8rem}
 em{font-style:italic}
-.eyebrow{font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.eyebrow{font-size:clamp(1rem,2.2vw,.76rem);letter-spacing:.15em;text-transform:uppercase;color:var(--mute);font-weight:600}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:.95em 1.55em;border-radius:999px;font:inherit;font-weight:600;text-decoration:none;border:0;cursor:pointer;transition:transform .2s}
 .btn:hover{transform:translateY(-2px)}.btn-ink{background:var(--ink);color:var(--paper)}.btn-line{border:1.5px solid var(--ink);background:none}
 .shine{position:relative;overflow:hidden}.shine::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-100%);animation:sh 3.2s infinite}
@@ -105,7 +105,7 @@ section{padding:100px 0}.head{max-width:740px;margin-bottom:46px}.head p{color:v
 details{border-bottom:1px solid var(--line);padding:20px 0}summary{cursor:pointer;font-weight:600;font-size:1.06rem;list-style:none;display:flex;justify-content:space-between}
 summary::after{content:"+";color:var(--acc);font-size:1.4rem;line-height:1}details[open] summary::after{content:"–"}details p{color:var(--mute);margin-top:10px}
 footer{padding:40px 0 60px;color:var(--mute);font-size:.95rem}
-footer .wrap a{padding:8px 0;min-height:44px;display:inline-flex;align-items:center}
+footer .wrap a{padding:8px 0;min-height:44px;display:inline-flex;align-items:center;font-size:.95rem}
 @media(max-width:760px){
   footer{font-size:1rem}
   footer .wrap a{font-size:1rem;padding:10px 0}
@@ -113,4 +113,5 @@ footer .wrap a{padding:8px 0;min-height:44px;display:inline-flex;align-items:cen
   .fc{font-size:.95rem}
 }
 .rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+.db button,.tg button,.wd .ctl2 button{min-height:44px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
