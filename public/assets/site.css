@@ -121,3 +121,14 @@ summary{display:flex;align-items:center;justify-content:space-between;min-height
 .rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
 .db button,.tg button,.wd .ctl2 button,.cw-x{min-height:44px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+/* Dec 16: phone hero demo + stat cards (no overlap, no cramped numbers) */
+@media(max-width:760px){
+ .screen{aspect-ratio:4/3}
+ .stage{overflow:hidden}
+ .building{justify-content:flex-start;padding:24px 8%}
+ .building h4{font-size:1.4rem;line-height:1.15;margin-bottom:10px}
+ .log{font-size:.9rem!important;line-height:1.6}
+ .log div:not(.in){display:none}
+ .demo .fc{position:static!important;display:flex!important;align-items:center;gap:14px;width:auto!important;max-width:none!important;margin:10px 0 0!important;animation:none!important;transform:none!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important}
+ .demo .fc b{display:inline-block;flex:0 0 auto;min-width:3.3em}
+}
