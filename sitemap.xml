@@ -1,2 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://netclicksbyari.tech/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://netclicksbyari.tech/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://netclicksbyari.tech/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/apply.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/builders.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/case-study-alameda-landscaping.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/case-study-blumer-homes.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/case-study-grand-ascension.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/case-study-js-barber-shop.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/case-study-lp-sealcoating.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/case-study-made-by-la.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/case-study-masterpiece-hfs.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/case-study-shay-crawford.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/credit-and-finance.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/dashboard-builder.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/faq.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/giving-back.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/home-services.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/how-it-works.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/platforms.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>https://netclicksbyari.tech/pricing.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/privacy.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+<url><loc>https://netclicksbyari.tech/services.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>https://netclicksbyari.tech/terms.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+<url><loc>https://netclicksbyari.tech/text.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/who-we-help.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://netclicksbyari.tech/work.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+</urlset>
