@@ -2,6 +2,7 @@
 (function(){
 const sec=document.getElementById('flow');if(!sec||!window.gsap||!window.ScrollTrigger)return;
 gsap.registerPlugin(ScrollTrigger);
+ScrollTrigger.config({ignoreMobileResize:true});
 const stage=sec.querySelector('.fl-stage'),cards=[...sec.querySelectorAll('.fl-card')],lanes=[...sec.querySelectorAll('.fl-lane')];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 // scatter positions (fractions of stage), hand-tuned like Azends' orbit arrays
@@ -23,5 +24,5 @@ function build(){
   tl.fromTo(".fl-out",{opacity:0,y:20},{opacity:1,y:0,duration:.25},1.1).to(".fl-ul path",{strokeDashoffset:0,duration:.3},1.25);
 }
 const go=()=>{build();if(window.__lenis&&!window.__lenis.__st){window.__lenis.on('scroll',ScrollTrigger.update);window.__lenis.__st=1}ScrollTrigger.refresh()};
-addEventListener('load',()=>setTimeout(go,150));let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(go,250)});
+addEventListener('load',()=>setTimeout(go,150));let rt,lastW=innerWidth;addEventListener('resize',()=>{if(innerWidth===lastW)return;lastW=innerWidth;clearTimeout(rt);rt=setTimeout(go,250)});
 })();

@@ -2,7 +2,7 @@
 <link rel="canonical" href="https://netclicksbyari.tech/platforms.html">
 <title>Platforms | NetClicks by Ari</title><meta name="description" content="Permit Watch, Credit Watch, missed-call text-back, review engine and client dashboards: the platforms behind NetClicks leads.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/extra.css"><link rel="stylesheet" href="assets/magic.css"><link rel="stylesheet" href="assets/ui.css"><script async src="https://news.google.com/swg/js/v1/publisher.js"></script></head><body data-site="netclicks">
+<link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/extra.css"><link rel="stylesheet" href="assets/magic.css"><link rel="stylesheet" href="assets/ui.css"><link rel="stylesheet" href="assets/mobile-menu.css"><script async src="https://news.google.com/swg/js/v1/publisher.js"></script></head><body data-site="netclicks">
 
 <header><div class="wrap"><nav><a class="logo" href="/">NetClicks <i>by Ari</i></a><div class="nl"><a href="platforms.html" class=on>Platforms</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="partners.html">Partners</a><a href="giving-back.html">Giving back</a><a href="how-it-works.html">How it works</a><a href="who-we-help.html">Who we help</a><a href="about.html">About</a><a href="dashboard-builder.html">Dashboard</a></div>
 <a class="btn btn-ink" href="apply.html" style="padding:.95em 1.55em;font-size:1rem;min-height:44px">Apply</a></nav></div></header>
@@ -65,4 +65,4 @@ const ph=document.getElementById('ph');const seq=[['miss','Missed call · 2:14 P
 function step(){if(si>=seq.length){setTimeout(()=>{[...ph.querySelectorAll('.bub')].forEach(b=>b.remove());si=0;step()},3200);return}const[k,t]=seq[si++],b=document.createElement('div');b.className='bub '+k;b.textContent=t;ph.appendChild(b);setTimeout(step,1700)}step();
 const starEls=[...document.querySelectorAll('#st i')];let sn=0;setInterval(()=>{sn=(sn+1)%7;starEls.forEach((s,i)=>s.classList.toggle('on',i<sn))},650);
 const pb=document.getElementById('pb');[22,30,28,41,38,52,60,71].forEach(h=>{const i=document.createElement('i');pb.appendChild(i);setTimeout(()=>i.style.height=h+'%',200)});
-</script><script src="assets/ui.js" defer></script><script src="assets/pref.js" data-domain="netclicksbyari.tech" defer></script></body></html>
+</script><script src="assets/mobile-menu.js" defer></script><script src="assets/menu-init.js" defer></script><script src="assets/ui.js" defer></script><script src="assets/pref.js" data-domain="netclicksbyari.tech" defer></script></body></html>

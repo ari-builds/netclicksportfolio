@@ -2,7 +2,7 @@
 <link rel="canonical" href="https://netclicksbyari.tech/faq.html">
 <title>FAQ | NetClicks by Ari</title><meta name="description" content="Answers about websites, leads, result-based ads, contracts and guarantees.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/extra.css"><link rel="stylesheet" href="assets/magic.css"><link rel="stylesheet" href="assets/ui.css"><script async src="https://news.google.com/swg/js/v1/publisher.js"></script></head><body data-site="netclicks">
+<link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/extra.css"><link rel="stylesheet" href="assets/magic.css"><link rel="stylesheet" href="assets/ui.css"><link rel="stylesheet" href="assets/mobile-menu.css"><script async src="https://news.google.com/swg/js/v1/publisher.js"></script></head><body data-site="netclicks">
 
 <header><div class="wrap"><nav><a class="logo" href="/">NetClicks <i>by Ari</i></a><div class="nl"><a href="platforms.html">Platforms</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="partners.html">Partners</a><a href="giving-back.html">Giving back</a><a href="how-it-works.html">How it works</a><a href="who-we-help.html">Who we help</a><a href="about.html">About</a><a href="dashboard-builder.html">Dashboard</a></div>
 <a class="btn btn-ink" href="apply.html" style="padding:.95em 1.55em;font-size:1rem;min-height:44px">Apply</a></nav></div></header>
@@ -45,4 +45,4 @@ const lf=document.querySelector('.lf svg');if(lf){const ps=[...lf.querySelectorA
 ps.forEach((p,k)=>{for(let j=0;j<4;j++){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('r',5);c.setAttribute('class','dot '+cls[k]);c.dataset.k=k;c.dataset.o=j/4+k*.1;g.appendChild(c)}});
 const cnt=lf.querySelector('#booked');let n=0,last=0;
 const tk=t=>{[...g.children].forEach(c=>{const p=ps[c.dataset.k],L=p.getTotalLength(),u=((t/3200)+ +c.dataset.o)%1,pt=p.getPointAtLength(u*L);c.setAttribute('cx',pt.x);c.setAttribute('cy',pt.y)});if(t-last>800){last=t;n++;cnt.textContent=n+' booked'}requestAnimationFrame(tk)};requestAnimationFrame(tk)}
-</script><script src="assets/ui.js" defer></script><script src="assets/pref.js" data-domain="netclicksbyari.tech" defer></script></body></html>
+</script><script src="assets/mobile-menu.js" defer></script><script src="assets/menu-init.js" defer></script><script src="assets/ui.js" defer></script><script src="assets/pref.js" data-domain="netclicksbyari.tech" defer></script></body></html>
